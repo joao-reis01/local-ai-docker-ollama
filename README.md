@@ -1,6 +1,6 @@
 # Local AI — Docker + Ollama
 
-![CI](https://github.com/aurakus/local-ai-docker-ollama/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/joao-reis01/local-ai-docker-ollama/actions/workflows/ci.yml/badge.svg)
 
 Ambiente de IA local: execução de LLMs (ex.: **Gemma**) via **Ollama**,
 orquestrado com **Docker Compose**, exposto através de uma **API REST em
