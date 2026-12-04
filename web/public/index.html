@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local AI — Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Local AI</h1>
+      <p class="subtitle">LLM local via Ollama, servido em containers Docker</p>
+    </header>
+
+    <div class="toolbar">
+      <label for="model-select">Modelo</label>
+      <select id="model-select"></select>
+      <span id="conn-status" class="status">verificando…</span>
+    </div>
+
+    <main id="messages" class="messages"></main>
+
+    <form id="chat-form" class="composer">
+      <textarea id="prompt-input" placeholder="Digite sua mensagem..." rows="2" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <footer class="metrics">
+      <span id="metric-latency">latência: —</span>
+      <span id="metric-tps">tokens/s: —</span>
+      <span id="metric-cpu">CPU host: —</span>
+      <span id="metric-mem">memória host: —</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
